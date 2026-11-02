@@ -1,0 +1,1199 @@
+{
+  "testSteps" : [ {
+    "recordedAttributes" : [ ],
+    "Step_Number" : 1,
+    "Step_Description" : "go to URL",
+    "Control_Type" : "WebElement",
+    "Locator_Type" : "",
+    "Locator_Value" : "",
+    "User_Action" : "Go to url",
+    "Data_Column" : "1",
+    "Step_Property" : "text",
+    "Step_Index" : "",
+    "Step_Data" : "https://www.roboform.com/filling-test-all-fields",
+    "Screenshot_Enabled" : true,
+    "Optional_Step_Enabled" : false,
+    "Parameterized_Step_Enabled" : false,
+    "Shadow_Step_Enabled" : false,
+    "Is_Iterate_Step" : false,
+    "Parent_Step_Number" : 1,
+    "Is_Manual_Step" : true,
+    "Skip_Test_Step" : false,
+    "Is_Sap" : false,
+    "Sap_Strategy" : null,
+    "Data_View_Type" : "text"
+  }, {
+    "recordedAttributes" : [ {
+      "Name" : "01___title"
+    }, {
+      "Xpath" : "//*[@name=\"01___title\"]"
+    }, {
+      "Xpath" : "/html/body/div[2]/form/div/div/div/div[2]/input"
+    }, {
+      "Xpath" : "(//input[@name='01___title'])[1]"
+    }, {
+      "Css" : ".col-xs-6>input",
+      "error" : "Locator unstable,input manually or select from list"
+    } ],
+    "Step_Number" : 2,
+    "Step_Description" : "Click operation on the element",
+    "Control_Type" : "WebElement",
+    "Locator_Type" : "Name",
+    "Locator_Value" : "01___title",
+    "User_Action" : "Click",
+    "Data_Column" : "2",
+    "Step_Property" : "text",
+    "Step_Index" : "0",
+    "Step_Data" : "",
+    "Screenshot_Enabled" : true,
+    "Optional_Step_Enabled" : false,
+    "Parameterized_Step_Enabled" : false,
+    "Shadow_Step_Enabled" : false,
+    "Is_Iterate_Step" : false,
+    "Parent_Step_Number" : 2,
+    "Is_Manual_Step" : false,
+    "Skip_Test_Step" : false,
+    "Is_Sap" : false,
+    "Sap_Strategy" : null,
+    "Data_View_Type" : "text"
+  }, {
+    "recordedAttributes" : [ ],
+    "Step_Number" : 3,
+    "Step_Description" : "verify otp 1",
+    "Control_Type" : "WebElement",
+    "Locator_Type" : "Name",
+    "Locator_Value" : "01___title",
+    "User_Action" : "Verify Otp",
+    "Data_Column" : "otp1",
+    "Step_Property" : "text",
+    "Step_Index" : "",
+    "Step_Data" : "",
+    "Screenshot_Enabled" : true,
+    "Optional_Step_Enabled" : false,
+    "Parameterized_Step_Enabled" : false,
+    "Shadow_Step_Enabled" : false,
+    "Is_Iterate_Step" : false,
+    "Parent_Step_Number" : 3,
+    "Is_Manual_Step" : true,
+    "Skip_Test_Step" : false,
+    "Is_Sap" : false,
+    "Sap_Strategy" : null,
+    "Data_View_Type" : "text"
+  }, {
+    "recordedAttributes" : [ {
+      "Name" : "01___title"
+    }, {
+      "Xpath" : "//*[@name=\"01___title\"]"
+    }, {
+      "Xpath" : "/html/body/div[2]/form/div/div/div/div[2]/input"
+    }, {
+      "Xpath" : "(//input[@name='01___title'])[1]"
+    }, {
+      "Css" : ".col-xs-6>input",
+      "error" : "Locator unstable,input manually or select from list"
+    } ],
+    "Step_Number" : 4,
+    "Step_Description" : "Set operation on the element",
+    "Control_Type" : "WebElement",
+    "Locator_Type" : "Name",
+    "Locator_Value" : "01___title",
+    "User_Action" : "Set",
+    "Data_Column" : "3",
+    "Step_Property" : "text",
+    "Step_Index" : "0",
+    "Step_Data" : "QA",
+    "Screenshot_Enabled" : true,
+    "Optional_Step_Enabled" : false,
+    "Parameterized_Step_Enabled" : false,
+    "Shadow_Step_Enabled" : false,
+    "Is_Iterate_Step" : false,
+    "Parent_Step_Number" : 4,
+    "Is_Manual_Step" : false,
+    "Skip_Test_Step" : false,
+    "Is_Sap" : false,
+    "Sap_Strategy" : null,
+    "Data_View_Type" : "text"
+  }, {
+    "recordedAttributes" : [ {
+      "Name" : "02frstname"
+    }, {
+      "Xpath" : "//*[@name=\"02frstname\"]"
+    }, {
+      "Xpath" : "/html/body/div[2]/form/div/div/div[2]/div[2]/input"
+    }, {
+      "Xpath" : "(//input[@name='02frstname'])[1]"
+    }, {
+      "Css" : ".col-xs-6>input",
+      "error" : "Locator unstable,input manually or select from list"
+    } ],
+    "Step_Number" : 5,
+    "Step_Description" : "Click operation on the element",
+    "Control_Type" : "WebElement",
+    "Locator_Type" : "Name",
+    "Locator_Value" : "02frstname",
+    "User_Action" : "Click",
+    "Data_Column" : "4",
+    "Step_Property" : "text",
+    "Step_Index" : "0",
+    "Step_Data" : "",
+    "Screenshot_Enabled" : true,
+    "Optional_Step_Enabled" : false,
+    "Parameterized_Step_Enabled" : false,
+    "Shadow_Step_Enabled" : false,
+    "Is_Iterate_Step" : false,
+    "Parent_Step_Number" : 5,
+    "Is_Manual_Step" : false,
+    "Skip_Test_Step" : false,
+    "Is_Sap" : false,
+    "Sap_Strategy" : null,
+    "Data_View_Type" : "text"
+  }, {
+    "recordedAttributes" : [ {
+      "Name" : "02frstname"
+    }, {
+      "Xpath" : "//*[@name=\"02frstname\"]"
+    }, {
+      "Xpath" : "/html/body/div[2]/form/div/div/div[2]/div[2]/input"
+    }, {
+      "Xpath" : "(//input[@name='02frstname'])[1]"
+    }, {
+      "Css" : ".col-xs-6>input",
+      "error" : "Locator unstable,input manually or select from list"
+    } ],
+    "Step_Number" : 6,
+    "Step_Description" : "Set operation on the element",
+    "Control_Type" : "WebElement",
+    "Locator_Type" : "Name",
+    "Locator_Value" : "02frstname",
+    "User_Action" : "Set",
+    "Data_Column" : "5",
+    "Step_Property" : "text",
+    "Step_Index" : "0",
+    "Step_Data" : "B",
+    "Screenshot_Enabled" : true,
+    "Optional_Step_Enabled" : false,
+    "Parameterized_Step_Enabled" : false,
+    "Shadow_Step_Enabled" : false,
+    "Is_Iterate_Step" : false,
+    "Parent_Step_Number" : 6,
+    "Is_Manual_Step" : false,
+    "Skip_Test_Step" : false,
+    "Is_Sap" : false,
+    "Sap_Strategy" : null,
+    "Data_View_Type" : "text"
+  }, {
+    "recordedAttributes" : [ {
+      "Name" : "03middle_i"
+    }, {
+      "Xpath" : "//*[@name=\"03middle_i\"]"
+    }, {
+      "Xpath" : "/html/body/div[2]/form/div/div/div[3]/div[2]/input"
+    }, {
+      "Xpath" : "(//input[@name='03middle_i'])[1]"
+    }, {
+      "Css" : ".col-xs-6>input",
+      "error" : "Locator unstable,input manually or select from list"
+    } ],
+    "Step_Number" : 7,
+    "Step_Description" : "Click operation on the element",
+    "Control_Type" : "WebElement",
+    "Locator_Type" : "Name",
+    "Locator_Value" : "03middle_i",
+    "User_Action" : "Click",
+    "Data_Column" : "6",
+    "Step_Property" : "text",
+    "Step_Index" : "0",
+    "Step_Data" : "",
+    "Screenshot_Enabled" : true,
+    "Optional_Step_Enabled" : false,
+    "Parameterized_Step_Enabled" : false,
+    "Shadow_Step_Enabled" : false,
+    "Is_Iterate_Step" : false,
+    "Parent_Step_Number" : 7,
+    "Is_Manual_Step" : false,
+    "Skip_Test_Step" : false,
+    "Is_Sap" : false,
+    "Sap_Strategy" : null,
+    "Data_View_Type" : "text"
+  }, {
+    "recordedAttributes" : [ {
+      "Name" : "03middle_i"
+    }, {
+      "Xpath" : "//*[@name=\"03middle_i\"]"
+    }, {
+      "Xpath" : "/html/body/div[2]/form/div/div/div[3]/div[2]/input"
+    }, {
+      "Xpath" : "(//input[@name='03middle_i'])[1]"
+    }, {
+      "Css" : ".col-xs-6>input",
+      "error" : "Locator unstable,input manually or select from list"
+    } ],
+    "Step_Number" : 8,
+    "Step_Description" : "Set operation on the element",
+    "Control_Type" : "WebElement",
+    "Locator_Type" : "Name",
+    "Locator_Value" : "03middle_i",
+    "User_Action" : "Set",
+    "Data_Column" : "7",
+    "Step_Property" : "text",
+    "Step_Index" : "0",
+    "Step_Data" : "A",
+    "Screenshot_Enabled" : true,
+    "Optional_Step_Enabled" : false,
+    "Parameterized_Step_Enabled" : false,
+    "Shadow_Step_Enabled" : false,
+    "Is_Iterate_Step" : false,
+    "Parent_Step_Number" : 8,
+    "Is_Manual_Step" : false,
+    "Skip_Test_Step" : false,
+    "Is_Sap" : false,
+    "Sap_Strategy" : null,
+    "Data_View_Type" : "text"
+  }, {
+    "recordedAttributes" : [ {
+      "Name" : "04lastname"
+    }, {
+      "Xpath" : "//*[@name=\"04lastname\"]"
+    }, {
+      "Xpath" : "/html/body/div[2]/form/div/div/div[4]/div[2]/input"
+    }, {
+      "Xpath" : "(//input[@name='04lastname'])[1]"
+    }, {
+      "Css" : ".col-xs-6>input",
+      "error" : "Locator unstable,input manually or select from list"
+    } ],
+    "Step_Number" : 9,
+    "Step_Description" : "Click operation on the element",
+    "Control_Type" : "WebElement",
+    "Locator_Type" : "Name",
+    "Locator_Value" : "04lastname",
+    "User_Action" : "Click",
+    "Data_Column" : "8",
+    "Step_Property" : "text",
+    "Step_Index" : "0",
+    "Step_Data" : "",
+    "Screenshot_Enabled" : true,
+    "Optional_Step_Enabled" : false,
+    "Parameterized_Step_Enabled" : false,
+    "Shadow_Step_Enabled" : false,
+    "Is_Iterate_Step" : false,
+    "Parent_Step_Number" : 9,
+    "Is_Manual_Step" : false,
+    "Skip_Test_Step" : false,
+    "Is_Sap" : false,
+    "Sap_Strategy" : null,
+    "Data_View_Type" : "text"
+  }, {
+    "recordedAttributes" : [ {
+      "Name" : "04lastname"
+    }, {
+      "Xpath" : "//*[@name=\"04lastname\"]"
+    }, {
+      "Xpath" : "/html/body/div[2]/form/div/div/div[4]/div[2]/input"
+    }, {
+      "Xpath" : "(//input[@name='04lastname'])[1]"
+    }, {
+      "Css" : ".col-xs-6>input",
+      "error" : "Locator unstable,input manually or select from list"
+    } ],
+    "Step_Number" : 10,
+    "Step_Description" : "Set operation on the element",
+    "Control_Type" : "WebElement",
+    "Locator_Type" : "Name",
+    "Locator_Value" : "04lastname",
+    "User_Action" : "Set",
+    "Data_Column" : "9",
+    "Step_Property" : "text",
+    "Step_Index" : "0",
+    "Step_Data" : "B",
+    "Screenshot_Enabled" : true,
+    "Optional_Step_Enabled" : false,
+    "Parameterized_Step_Enabled" : false,
+    "Shadow_Step_Enabled" : false,
+    "Is_Iterate_Step" : false,
+    "Parent_Step_Number" : 10,
+    "Is_Manual_Step" : false,
+    "Skip_Test_Step" : false,
+    "Is_Sap" : false,
+    "Sap_Strategy" : null,
+    "Data_View_Type" : "text"
+  }, {
+    "recordedAttributes" : [ {
+      "Name" : "04fullname"
+    }, {
+      "Xpath" : "//*[@name=\"04fullname\"]"
+    }, {
+      "Xpath" : "/html/body/div[2]/form/div/div/div[5]/div[2]/input"
+    }, {
+      "Xpath" : "(//input[@name='04fullname'])[1]"
+    }, {
+      "Css" : ".col-xs-6>input",
+      "error" : "Locator unstable,input manually or select from list"
+    } ],
+    "Step_Number" : 11,
+    "Step_Description" : "Click operation on the element",
+    "Control_Type" : "WebElement",
+    "Locator_Type" : "Name",
+    "Locator_Value" : "04fullname",
+    "User_Action" : "Click",
+    "Data_Column" : "10",
+    "Step_Property" : "text",
+    "Step_Index" : "0",
+    "Step_Data" : "",
+    "Screenshot_Enabled" : true,
+    "Optional_Step_Enabled" : false,
+    "Parameterized_Step_Enabled" : false,
+    "Shadow_Step_Enabled" : false,
+    "Is_Iterate_Step" : false,
+    "Parent_Step_Number" : 11,
+    "Is_Manual_Step" : false,
+    "Skip_Test_Step" : false,
+    "Is_Sap" : false,
+    "Sap_Strategy" : null,
+    "Data_View_Type" : "text"
+  }, {
+    "recordedAttributes" : [ {
+      "Name" : "04fullname"
+    }, {
+      "Xpath" : "//*[@name=\"04fullname\"]"
+    }, {
+      "Xpath" : "/html/body/div[2]/form/div/div/div[5]/div[2]/input"
+    }, {
+      "Xpath" : "(//input[@name='04fullname'])[1]"
+    }, {
+      "Css" : ".col-xs-6>input",
+      "error" : "Locator unstable,input manually or select from list"
+    } ],
+    "Step_Number" : 12,
+    "Step_Description" : "Set operation on the element",
+    "Control_Type" : "WebElement",
+    "Locator_Type" : "Name",
+    "Locator_Value" : "04fullname",
+    "User_Action" : "Set",
+    "Data_Column" : "11",
+    "Step_Property" : "text",
+    "Step_Index" : "0",
+    "Step_Data" : "Pavithra B",
+    "Screenshot_Enabled" : true,
+    "Optional_Step_Enabled" : false,
+    "Parameterized_Step_Enabled" : false,
+    "Shadow_Step_Enabled" : false,
+    "Is_Iterate_Step" : false,
+    "Parent_Step_Number" : 12,
+    "Is_Manual_Step" : false,
+    "Skip_Test_Step" : false,
+    "Is_Sap" : false,
+    "Sap_Strategy" : null,
+    "Data_View_Type" : "text"
+  }, {
+    "recordedAttributes" : [ {
+      "Name" : "05_company"
+    }, {
+      "Xpath" : "//*[@name=\"05_company\"]"
+    }, {
+      "Xpath" : "/html/body/div[2]/form/div/div/div[6]/div[2]/input"
+    }, {
+      "Xpath" : "(//input[@name='05_company'])[1]"
+    }, {
+      "Css" : ".col-xs-6>input",
+      "error" : "Locator unstable,input manually or select from list"
+    } ],
+    "Step_Number" : 13,
+    "Step_Description" : "Click operation on the element",
+    "Control_Type" : "WebElement",
+    "Locator_Type" : "Name",
+    "Locator_Value" : "05_company",
+    "User_Action" : "Click",
+    "Data_Column" : "12",
+    "Step_Property" : "text",
+    "Step_Index" : "0",
+    "Step_Data" : "",
+    "Screenshot_Enabled" : true,
+    "Optional_Step_Enabled" : false,
+    "Parameterized_Step_Enabled" : false,
+    "Shadow_Step_Enabled" : false,
+    "Is_Iterate_Step" : false,
+    "Parent_Step_Number" : 13,
+    "Is_Manual_Step" : false,
+    "Skip_Test_Step" : false,
+    "Is_Sap" : false,
+    "Sap_Strategy" : null,
+    "Data_View_Type" : "text"
+  }, {
+    "recordedAttributes" : [ ],
+    "Step_Number" : 14,
+    "Step_Description" : "verify otp",
+    "Control_Type" : "WebElement",
+    "Locator_Type" : "Name",
+    "Locator_Value" : "05_company",
+    "User_Action" : "Verify Otp",
+    "Data_Column" : "otp2",
+    "Step_Property" : "text",
+    "Step_Index" : "",
+    "Step_Data" : "",
+    "Screenshot_Enabled" : true,
+    "Optional_Step_Enabled" : false,
+    "Parameterized_Step_Enabled" : false,
+    "Shadow_Step_Enabled" : false,
+    "Is_Iterate_Step" : false,
+    "Parent_Step_Number" : 14,
+    "Is_Manual_Step" : true,
+    "Skip_Test_Step" : false,
+    "Is_Sap" : false,
+    "Sap_Strategy" : null,
+    "Data_View_Type" : "text"
+  }, {
+    "recordedAttributes" : [ {
+      "Name" : "05_company"
+    }, {
+      "Xpath" : "//*[@name=\"05_company\"]"
+    }, {
+      "Xpath" : "/html/body/div[2]/form/div/div/div[6]/div[2]/input"
+    }, {
+      "Xpath" : "(//input[@name='05_company'])[1]"
+    }, {
+      "Css" : ".col-xs-6>input",
+      "error" : "Locator unstable,input manually or select from list"
+    } ],
+    "Step_Number" : 15,
+    "Step_Description" : "Set operation on the element",
+    "Control_Type" : "WebElement",
+    "Locator_Type" : "Name",
+    "Locator_Value" : "05_company",
+    "User_Action" : "Set",
+    "Data_Column" : "13",
+    "Step_Property" : "text",
+    "Step_Index" : "0",
+    "Step_Data" : "Qyrus",
+    "Screenshot_Enabled" : true,
+    "Optional_Step_Enabled" : false,
+    "Parameterized_Step_Enabled" : false,
+    "Shadow_Step_Enabled" : false,
+    "Is_Iterate_Step" : false,
+    "Parent_Step_Number" : 15,
+    "Is_Manual_Step" : false,
+    "Skip_Test_Step" : false,
+    "Is_Sap" : false,
+    "Sap_Strategy" : null,
+    "Data_View_Type" : "text"
+  }, {
+    "recordedAttributes" : [ {
+      "Name" : "06position"
+    }, {
+      "Xpath" : "//*[@name=\"06position\"]"
+    }, {
+      "Xpath" : "/html/body/div[2]/form/div/div/div[7]/div[2]/input"
+    }, {
+      "Xpath" : "(//input[@name='06position'])[1]"
+    }, {
+      "Css" : ".col-xs-6>input",
+      "error" : "Locator unstable,input manually or select from list"
+    } ],
+    "Step_Number" : 16,
+    "Step_Description" : "Click operation on the element",
+    "Control_Type" : "WebElement",
+    "Locator_Type" : "Name",
+    "Locator_Value" : "06position",
+    "User_Action" : "Click",
+    "Data_Column" : "14",
+    "Step_Property" : "text",
+    "Step_Index" : "0",
+    "Step_Data" : "",
+    "Screenshot_Enabled" : true,
+    "Optional_Step_Enabled" : false,
+    "Parameterized_Step_Enabled" : false,
+    "Shadow_Step_Enabled" : false,
+    "Is_Iterate_Step" : false,
+    "Parent_Step_Number" : 16,
+    "Is_Manual_Step" : false,
+    "Skip_Test_Step" : false,
+    "Is_Sap" : false,
+    "Sap_Strategy" : null,
+    "Data_View_Type" : "text"
+  }, {
+    "recordedAttributes" : [ {
+      "Name" : "06position"
+    }, {
+      "Xpath" : "//*[@name=\"06position\"]"
+    }, {
+      "Xpath" : "/html/body/div[2]/form/div/div/div[7]/div[2]/input"
+    }, {
+      "Xpath" : "(//input[@name='06position'])[1]"
+    }, {
+      "Css" : ".col-xs-6>input",
+      "error" : "Locator unstable,input manually or select from list"
+    } ],
+    "Step_Number" : 17,
+    "Step_Description" : "Set operation on the element",
+    "Control_Type" : "WebElement",
+    "Locator_Type" : "Name",
+    "Locator_Value" : "06position",
+    "User_Action" : "Set",
+    "Data_Column" : "15",
+    "Step_Property" : "text",
+    "Step_Index" : "0",
+    "Step_Data" : "Tester",
+    "Screenshot_Enabled" : true,
+    "Optional_Step_Enabled" : false,
+    "Parameterized_Step_Enabled" : false,
+    "Shadow_Step_Enabled" : false,
+    "Is_Iterate_Step" : false,
+    "Parent_Step_Number" : 17,
+    "Is_Manual_Step" : false,
+    "Skip_Test_Step" : false,
+    "Is_Sap" : false,
+    "Sap_Strategy" : null,
+    "Data_View_Type" : "text"
+  }, {
+    "recordedAttributes" : [ {
+      "Name" : "10address1"
+    }, {
+      "Xpath" : "//*[@name=\"10address1\"]"
+    }, {
+      "Xpath" : "/html/body/div[2]/form/div/div/div[8]/div[2]/input"
+    }, {
+      "Xpath" : "(//input[@name='10address1'])[1]"
+    }, {
+      "Css" : ".col-xs-6>input",
+      "error" : "Locator unstable,input manually or select from list"
+    } ],
+    "Step_Number" : 18,
+    "Step_Description" : "Click operation on the element",
+    "Control_Type" : "WebElement",
+    "Locator_Type" : "Name",
+    "Locator_Value" : "10address1",
+    "User_Action" : "Click",
+    "Data_Column" : "16",
+    "Step_Property" : "text",
+    "Step_Index" : "0",
+    "Step_Data" : "",
+    "Screenshot_Enabled" : true,
+    "Optional_Step_Enabled" : false,
+    "Parameterized_Step_Enabled" : false,
+    "Shadow_Step_Enabled" : false,
+    "Is_Iterate_Step" : false,
+    "Parent_Step_Number" : 18,
+    "Is_Manual_Step" : false,
+    "Skip_Test_Step" : false,
+    "Is_Sap" : false,
+    "Sap_Strategy" : null,
+    "Data_View_Type" : "text"
+  }, {
+    "recordedAttributes" : [ {
+      "Name" : "13adr_city"
+    }, {
+      "Xpath" : "//*[@name=\"13adr_city\"]"
+    }, {
+      "Xpath" : "/html/body/div[2]/form/div/div/div[10]/div[2]/input"
+    }, {
+      "Xpath" : "(//input[@name='13adr_city'])[1]"
+    }, {
+      "Css" : ".col-xs-6>input",
+      "error" : "Locator unstable,input manually or select from list"
+    } ],
+    "Step_Number" : 19,
+    "Step_Description" : "Click operation on the element",
+    "Control_Type" : "WebElement",
+    "Locator_Type" : "Name",
+    "Locator_Value" : "13adr_city",
+    "User_Action" : "Click",
+    "Data_Column" : "17",
+    "Step_Property" : "text",
+    "Step_Index" : "0",
+    "Step_Data" : "",
+    "Screenshot_Enabled" : true,
+    "Optional_Step_Enabled" : false,
+    "Parameterized_Step_Enabled" : false,
+    "Shadow_Step_Enabled" : false,
+    "Is_Iterate_Step" : false,
+    "Parent_Step_Number" : 19,
+    "Is_Manual_Step" : false,
+    "Skip_Test_Step" : false,
+    "Is_Sap" : false,
+    "Sap_Strategy" : null,
+    "Data_View_Type" : "text"
+  }, {
+    "recordedAttributes" : [ ],
+    "Step_Number" : 20,
+    "Step_Description" : "verify otp 3",
+    "Control_Type" : "WebElement",
+    "Locator_Type" : "Name",
+    "Locator_Value" : "13adr_city",
+    "User_Action" : "Verify Otp",
+    "Data_Column" : "otp3",
+    "Step_Property" : "text",
+    "Step_Index" : "",
+    "Step_Data" : "",
+    "Screenshot_Enabled" : true,
+    "Optional_Step_Enabled" : false,
+    "Parameterized_Step_Enabled" : false,
+    "Shadow_Step_Enabled" : false,
+    "Is_Iterate_Step" : false,
+    "Parent_Step_Number" : 20,
+    "Is_Manual_Step" : true,
+    "Skip_Test_Step" : false,
+    "Is_Sap" : false,
+    "Sap_Strategy" : null,
+    "Data_View_Type" : "text"
+  }, {
+    "recordedAttributes" : [ {
+      "Name" : "13adr_city"
+    }, {
+      "Xpath" : "//*[@name=\"13adr_city\"]"
+    }, {
+      "Xpath" : "/html/body/div[2]/form/div/div/div[10]/div[2]/input"
+    }, {
+      "Xpath" : "(//input[@name='13adr_city'])[1]"
+    }, {
+      "Css" : ".col-xs-6>input",
+      "error" : "Locator unstable,input manually or select from list"
+    } ],
+    "Step_Number" : 21,
+    "Step_Description" : "Set operation on the element",
+    "Control_Type" : "WebElement",
+    "Locator_Type" : "Name",
+    "Locator_Value" : "13adr_city",
+    "User_Action" : "Set",
+    "Data_Column" : "18",
+    "Step_Property" : "text",
+    "Step_Index" : "0",
+    "Step_Data" : "Bgrl",
+    "Screenshot_Enabled" : true,
+    "Optional_Step_Enabled" : false,
+    "Parameterized_Step_Enabled" : false,
+    "Shadow_Step_Enabled" : false,
+    "Is_Iterate_Step" : false,
+    "Parent_Step_Number" : 21,
+    "Is_Manual_Step" : false,
+    "Skip_Test_Step" : false,
+    "Is_Sap" : false,
+    "Sap_Strategy" : null,
+    "Data_View_Type" : "text"
+  }, {
+    "recordedAttributes" : [ {
+      "Name" : "30_user_id"
+    }, {
+      "Xpath" : "//*[@name=\"30_user_id\"]"
+    }, {
+      "Xpath" : "/html/body/div[2]/form/div/div[2]/div/div[2]/input"
+    }, {
+      "Xpath" : "(//input[@name='30_user_id'])[1]"
+    }, {
+      "Css" : ".col-xs-6>input",
+      "error" : "Locator unstable,input manually or select from list"
+    } ],
+    "Step_Number" : 22,
+    "Step_Description" : "Click operation on the element",
+    "Control_Type" : "WebElement",
+    "Locator_Type" : "Name",
+    "Locator_Value" : "30_user_id",
+    "User_Action" : "Click",
+    "Data_Column" : "19",
+    "Step_Property" : "text",
+    "Step_Index" : "0",
+    "Step_Data" : "",
+    "Screenshot_Enabled" : true,
+    "Optional_Step_Enabled" : false,
+    "Parameterized_Step_Enabled" : false,
+    "Shadow_Step_Enabled" : false,
+    "Is_Iterate_Step" : false,
+    "Parent_Step_Number" : 22,
+    "Is_Manual_Step" : false,
+    "Skip_Test_Step" : false,
+    "Is_Sap" : false,
+    "Sap_Strategy" : null,
+    "Data_View_Type" : "text"
+  }, {
+    "recordedAttributes" : [ {
+      "Name" : "30_user_id"
+    }, {
+      "Xpath" : "//*[@name=\"30_user_id\"]"
+    }, {
+      "Xpath" : "/html/body/div[2]/form/div/div[2]/div/div[2]/input"
+    }, {
+      "Xpath" : "(//input[@name='30_user_id'])[1]"
+    }, {
+      "Css" : ".col-xs-6>input",
+      "error" : "Locator unstable,input manually or select from list"
+    } ],
+    "Step_Number" : 23,
+    "Step_Description" : "Set operation on the element",
+    "Control_Type" : "WebElement",
+    "Locator_Type" : "Name",
+    "Locator_Value" : "30_user_id",
+    "User_Action" : "Set",
+    "Data_Column" : "20",
+    "Step_Property" : "text",
+    "Step_Index" : "0",
+    "Step_Data" : "bondigap@qyrus.com",
+    "Screenshot_Enabled" : true,
+    "Optional_Step_Enabled" : false,
+    "Parameterized_Step_Enabled" : false,
+    "Shadow_Step_Enabled" : false,
+    "Is_Iterate_Step" : false,
+    "Parent_Step_Number" : 23,
+    "Is_Manual_Step" : false,
+    "Skip_Test_Step" : false,
+    "Is_Sap" : false,
+    "Sap_Strategy" : null,
+    "Data_View_Type" : "text"
+  }, {
+    "recordedAttributes" : [ {
+      "Name" : "31password"
+    }, {
+      "Xpath" : "//*[@name=\"31password\"]"
+    }, {
+      "Xpath" : "/html/body/div[2]/form/div/div[2]/div[2]/div[2]/input"
+    }, {
+      "Xpath" : "(//input[@name='31password'])[1]"
+    }, {
+      "Css" : ".col-xs-6>input",
+      "error" : "Locator unstable,input manually or select from list"
+    } ],
+    "Step_Number" : 24,
+    "Step_Description" : "Click operation on the element",
+    "Control_Type" : "WebElement",
+    "Locator_Type" : "Name",
+    "Locator_Value" : "31password",
+    "User_Action" : "Click",
+    "Data_Column" : "21",
+    "Step_Property" : "text",
+    "Step_Index" : "0",
+    "Step_Data" : "",
+    "Screenshot_Enabled" : true,
+    "Optional_Step_Enabled" : false,
+    "Parameterized_Step_Enabled" : false,
+    "Shadow_Step_Enabled" : false,
+    "Is_Iterate_Step" : false,
+    "Parent_Step_Number" : 24,
+    "Is_Manual_Step" : false,
+    "Skip_Test_Step" : false,
+    "Is_Sap" : false,
+    "Sap_Strategy" : null,
+    "Data_View_Type" : "text"
+  }, {
+    "recordedAttributes" : [ {
+      "Name" : "31password"
+    }, {
+      "Xpath" : "//*[@name=\"31password\"]"
+    }, {
+      "Xpath" : "/html/body/div[2]/form/div/div[2]/div[2]/div[2]/input"
+    }, {
+      "Xpath" : "(//input[@name='31password'])[1]"
+    }, {
+      "Css" : ".col-xs-6>input",
+      "error" : "Locator unstable,input manually or select from list"
+    } ],
+    "Step_Number" : 25,
+    "Step_Description" : "Set operation on the element",
+    "Control_Type" : "WebElement",
+    "Locator_Type" : "Name",
+    "Locator_Value" : "31password",
+    "User_Action" : "Set",
+    "Data_Column" : "22",
+    "Step_Property" : "text",
+    "Step_Index" : "0",
+    "Step_Data" : "password123",
+    "Screenshot_Enabled" : true,
+    "Optional_Step_Enabled" : false,
+    "Parameterized_Step_Enabled" : false,
+    "Shadow_Step_Enabled" : false,
+    "Is_Iterate_Step" : false,
+    "Parent_Step_Number" : 25,
+    "Is_Manual_Step" : false,
+    "Skip_Test_Step" : false,
+    "Is_Sap" : false,
+    "Sap_Strategy" : null,
+    "Data_View_Type" : "text"
+  }, {
+    "recordedAttributes" : [ {
+      "Name" : "41ccnumber"
+    }, {
+      "Xpath" : "//*[@name=\"41ccnumber\"]"
+    }, {
+      "Xpath" : "/html/body/div[2]/form/div/div[2]/div[4]/div[2]/input"
+    }, {
+      "Xpath" : "(//input[@name='41ccnumber'])[1]"
+    }, {
+      "Css" : ".col-xs-6>input",
+      "error" : "Locator unstable,input manually or select from list"
+    } ],
+    "Step_Number" : 26,
+    "Step_Description" : "Click operation on the element",
+    "Control_Type" : "WebElement",
+    "Locator_Type" : "Name",
+    "Locator_Value" : "41ccnumber",
+    "User_Action" : "Click",
+    "Data_Column" : "23",
+    "Step_Property" : "text",
+    "Step_Index" : "0",
+    "Step_Data" : "",
+    "Screenshot_Enabled" : true,
+    "Optional_Step_Enabled" : false,
+    "Parameterized_Step_Enabled" : false,
+    "Shadow_Step_Enabled" : false,
+    "Is_Iterate_Step" : false,
+    "Parent_Step_Number" : 26,
+    "Is_Manual_Step" : false,
+    "Skip_Test_Step" : false,
+    "Is_Sap" : false,
+    "Sap_Strategy" : null,
+    "Data_View_Type" : "text"
+  }, {
+    "recordedAttributes" : [ {
+      "Name" : "41ccnumber"
+    }, {
+      "Xpath" : "//*[@name=\"41ccnumber\"]"
+    }, {
+      "Xpath" : "/html/body/div[2]/form/div/div[2]/div[4]/div[2]/input"
+    }, {
+      "Xpath" : "(//input[@name='41ccnumber'])[1]"
+    }, {
+      "Css" : ".col-xs-6>input",
+      "error" : "Locator unstable,input manually or select from list"
+    } ],
+    "Step_Number" : 27,
+    "Step_Description" : "Set operation on the element",
+    "Control_Type" : "WebElement",
+    "Locator_Type" : "Name",
+    "Locator_Value" : "41ccnumber",
+    "User_Action" : "Set",
+    "Data_Column" : "24",
+    "Step_Property" : "text",
+    "Step_Index" : "0",
+    "Step_Data" : "12345678909",
+    "Screenshot_Enabled" : true,
+    "Optional_Step_Enabled" : false,
+    "Parameterized_Step_Enabled" : false,
+    "Shadow_Step_Enabled" : false,
+    "Is_Iterate_Step" : false,
+    "Parent_Step_Number" : 27,
+    "Is_Manual_Step" : false,
+    "Skip_Test_Step" : false,
+    "Is_Sap" : false,
+    "Sap_Strategy" : null,
+    "Data_View_Type" : "text"
+  }, {
+    "recordedAttributes" : [ {
+      "Name" : "43cvc"
+    }, {
+      "Xpath" : "//*[@name=\"43cvc\"]"
+    }, {
+      "Xpath" : "/html/body/div[2]/form/div/div[2]/div[5]/div[2]/input"
+    }, {
+      "Xpath" : "(//input[@name='43cvc'])[1]"
+    }, {
+      "Css" : ".col-xs-6>input",
+      "error" : "Locator unstable,input manually or select from list"
+    } ],
+    "Step_Number" : 28,
+    "Step_Description" : "Click operation on the element",
+    "Control_Type" : "WebElement",
+    "Locator_Type" : "Name",
+    "Locator_Value" : "43cvc",
+    "User_Action" : "Click",
+    "Data_Column" : "25",
+    "Step_Property" : "text",
+    "Step_Index" : "0",
+    "Step_Data" : "",
+    "Screenshot_Enabled" : true,
+    "Optional_Step_Enabled" : false,
+    "Parameterized_Step_Enabled" : false,
+    "Shadow_Step_Enabled" : false,
+    "Is_Iterate_Step" : false,
+    "Parent_Step_Number" : 28,
+    "Is_Manual_Step" : false,
+    "Skip_Test_Step" : false,
+    "Is_Sap" : false,
+    "Sap_Strategy" : null,
+    "Data_View_Type" : "text"
+  }, {
+    "recordedAttributes" : [ {
+      "Name" : "43cvc"
+    }, {
+      "Xpath" : "//*[@name=\"43cvc\"]"
+    }, {
+      "Xpath" : "/html/body/div[2]/form/div/div[2]/div[5]/div[2]/input"
+    }, {
+      "Xpath" : "(//input[@name='43cvc'])[1]"
+    }, {
+      "Css" : ".col-xs-6>input",
+      "error" : "Locator unstable,input manually or select from list"
+    } ],
+    "Step_Number" : 29,
+    "Step_Description" : "Set operation on the element",
+    "Control_Type" : "WebElement",
+    "Locator_Type" : "Name",
+    "Locator_Value" : "43cvc",
+    "User_Action" : "Set",
+    "Data_Column" : "26",
+    "Step_Property" : "text",
+    "Step_Index" : "0",
+    "Step_Data" : "5463",
+    "Screenshot_Enabled" : true,
+    "Optional_Step_Enabled" : false,
+    "Parameterized_Step_Enabled" : false,
+    "Shadow_Step_Enabled" : false,
+    "Is_Iterate_Step" : false,
+    "Parent_Step_Number" : 29,
+    "Is_Manual_Step" : false,
+    "Skip_Test_Step" : false,
+    "Is_Sap" : false,
+    "Sap_Strategy" : null,
+    "Data_View_Type" : "text"
+  }, {
+    "recordedAttributes" : [ {
+      "Name" : "44cc_uname"
+    }, {
+      "Xpath" : "//*[@name=\"44cc_uname\"]"
+    }, {
+      "Xpath" : "/html/body/div[2]/form/div/div[2]/div[7]/div[2]/input"
+    }, {
+      "Xpath" : "(//input[@name='44cc_uname'])[1]"
+    }, {
+      "Css" : ".col-xs-6>input",
+      "error" : "Locator unstable,input manually or select from list"
+    } ],
+    "Step_Number" : 30,
+    "Step_Description" : "Click operation on the element",
+    "Control_Type" : "WebElement",
+    "Locator_Type" : "Name",
+    "Locator_Value" : "44cc_uname",
+    "User_Action" : "Click",
+    "Data_Column" : "27",
+    "Step_Property" : "text",
+    "Step_Index" : "0",
+    "Step_Data" : "",
+    "Screenshot_Enabled" : true,
+    "Optional_Step_Enabled" : false,
+    "Parameterized_Step_Enabled" : false,
+    "Shadow_Step_Enabled" : false,
+    "Is_Iterate_Step" : false,
+    "Parent_Step_Number" : 30,
+    "Is_Manual_Step" : false,
+    "Skip_Test_Step" : false,
+    "Is_Sap" : false,
+    "Sap_Strategy" : null,
+    "Data_View_Type" : "text"
+  }, {
+    "recordedAttributes" : [ {
+      "Name" : "44cc_uname"
+    }, {
+      "Xpath" : "//*[@name=\"44cc_uname\"]"
+    }, {
+      "Xpath" : "/html/body/div[2]/form/div/div[2]/div[7]/div[2]/input"
+    }, {
+      "Xpath" : "(//input[@name='44cc_uname'])[1]"
+    }, {
+      "Css" : ".col-xs-6>input",
+      "error" : "Locator unstable,input manually or select from list"
+    } ],
+    "Step_Number" : 31,
+    "Step_Description" : "Set operation on the element",
+    "Control_Type" : "WebElement",
+    "Locator_Type" : "Name",
+    "Locator_Value" : "44cc_uname",
+    "User_Action" : "Set",
+    "Data_Column" : "28",
+    "Step_Property" : "text",
+    "Step_Index" : "0",
+    "Step_Data" : "B",
+    "Screenshot_Enabled" : true,
+    "Optional_Step_Enabled" : false,
+    "Parameterized_Step_Enabled" : false,
+    "Shadow_Step_Enabled" : false,
+    "Is_Iterate_Step" : false,
+    "Parent_Step_Number" : 31,
+    "Is_Manual_Step" : false,
+    "Skip_Test_Step" : false,
+    "Is_Sap" : false,
+    "Sap_Strategy" : null,
+    "Data_View_Type" : "text"
+  }, {
+    "recordedAttributes" : [ {
+      "Name" : "45ccissuer"
+    }, {
+      "Xpath" : "//*[@name=\"45ccissuer\"]"
+    }, {
+      "Xpath" : "/html/body/div[2]/form/div/div[2]/div[8]/div[2]/input"
+    }, {
+      "Xpath" : "(//input[@name='45ccissuer'])[1]"
+    }, {
+      "Css" : ".col-xs-6>input",
+      "error" : "Locator unstable,input manually or select from list"
+    } ],
+    "Step_Number" : 32,
+    "Step_Description" : "Click operation on the element",
+    "Control_Type" : "WebElement",
+    "Locator_Type" : "Name",
+    "Locator_Value" : "45ccissuer",
+    "User_Action" : "Click",
+    "Data_Column" : "29",
+    "Step_Property" : "text",
+    "Step_Index" : "0",
+    "Step_Data" : "",
+    "Screenshot_Enabled" : true,
+    "Optional_Step_Enabled" : false,
+    "Parameterized_Step_Enabled" : false,
+    "Shadow_Step_Enabled" : false,
+    "Is_Iterate_Step" : false,
+    "Parent_Step_Number" : 32,
+    "Is_Manual_Step" : false,
+    "Skip_Test_Step" : false,
+    "Is_Sap" : false,
+    "Sap_Strategy" : null,
+    "Data_View_Type" : "text"
+  }, {
+    "recordedAttributes" : [ ],
+    "Step_Number" : 33,
+    "Step_Description" : "verify otp",
+    "Control_Type" : "WebElement",
+    "Locator_Type" : "Name",
+    "Locator_Value" : "45ccissuer",
+    "User_Action" : "Verify Otp",
+    "Data_Column" : "otp4",
+    "Step_Property" : "text",
+    "Step_Index" : "",
+    "Step_Data" : "",
+    "Screenshot_Enabled" : true,
+    "Optional_Step_Enabled" : false,
+    "Parameterized_Step_Enabled" : false,
+    "Shadow_Step_Enabled" : false,
+    "Is_Iterate_Step" : false,
+    "Parent_Step_Number" : 33,
+    "Is_Manual_Step" : true,
+    "Skip_Test_Step" : false,
+    "Is_Sap" : false,
+    "Sap_Strategy" : null,
+    "Data_View_Type" : "text"
+  }, {
+    "recordedAttributes" : [ {
+      "Name" : "45ccissuer"
+    }, {
+      "Xpath" : "//*[@name=\"45ccissuer\"]"
+    }, {
+      "Xpath" : "/html/body/div[2]/form/div/div[2]/div[8]/div[2]/input"
+    }, {
+      "Xpath" : "(//input[@name='45ccissuer'])[1]"
+    }, {
+      "Css" : ".col-xs-6>input",
+      "error" : "Locator unstable,input manually or select from list"
+    } ],
+    "Step_Number" : 34,
+    "Step_Description" : "Set operation on the element",
+    "Control_Type" : "WebElement",
+    "Locator_Type" : "Name",
+    "Locator_Value" : "45ccissuer",
+    "User_Action" : "Set",
+    "Data_Column" : "30",
+    "Step_Property" : "text",
+    "Step_Index" : "0",
+    "Step_Data" : "sbi",
+    "Screenshot_Enabled" : true,
+    "Optional_Step_Enabled" : false,
+    "Parameterized_Step_Enabled" : false,
+    "Shadow_Step_Enabled" : false,
+    "Is_Iterate_Step" : false,
+    "Parent_Step_Number" : 34,
+    "Is_Manual_Step" : false,
+    "Skip_Test_Step" : false,
+    "Is_Sap" : false,
+    "Sap_Strategy" : null,
+    "Data_View_Type" : "text"
+  }, {
+    "recordedAttributes" : [ {
+      "Name" : "46cccstsvc"
+    }, {
+      "Xpath" : "//*[@name=\"46cccstsvc\"]"
+    }, {
+      "Xpath" : "/html/body/div[2]/form/div/div[2]/div[9]/div[2]/input"
+    }, {
+      "Xpath" : "(//input[@name='46cccstsvc'])[1]"
+    }, {
+      "Css" : ".col-xs-6>input",
+      "error" : "Locator unstable,input manually or select from list"
+    } ],
+    "Step_Number" : 35,
+    "Step_Description" : "Click operation on the element",
+    "Control_Type" : "WebElement",
+    "Locator_Type" : "Name",
+    "Locator_Value" : "46cccstsvc",
+    "User_Action" : "Click",
+    "Data_Column" : "31",
+    "Step_Property" : "text",
+    "Step_Index" : "0",
+    "Step_Data" : "",
+    "Screenshot_Enabled" : true,
+    "Optional_Step_Enabled" : false,
+    "Parameterized_Step_Enabled" : false,
+    "Shadow_Step_Enabled" : false,
+    "Is_Iterate_Step" : false,
+    "Parent_Step_Number" : 35,
+    "Is_Manual_Step" : false,
+    "Skip_Test_Step" : false,
+    "Is_Sap" : false,
+    "Sap_Strategy" : null,
+    "Data_View_Type" : "text"
+  }, {
+    "recordedAttributes" : [ {
+      "Name" : "46cccstsvc"
+    }, {
+      "Xpath" : "//*[@name=\"46cccstsvc\"]"
+    }, {
+      "Xpath" : "/html/body/div[2]/form/div/div[2]/div[9]/div[2]/input"
+    }, {
+      "Xpath" : "(//input[@name='46cccstsvc'])[1]"
+    }, {
+      "Css" : ".col-xs-6>input",
+      "error" : "Locator unstable,input manually or select from list"
+    } ],
+    "Step_Number" : 36,
+    "Step_Description" : "Set operation on the element",
+    "Control_Type" : "WebElement",
+    "Locator_Type" : "Name",
+    "Locator_Value" : "46cccstsvc",
+    "User_Action" : "Set",
+    "Data_Column" : "32",
+    "Step_Property" : "text",
+    "Step_Index" : "0",
+    "Step_Data" : "2321",
+    "Screenshot_Enabled" : true,
+    "Optional_Step_Enabled" : false,
+    "Parameterized_Step_Enabled" : false,
+    "Shadow_Step_Enabled" : false,
+    "Is_Iterate_Step" : false,
+    "Parent_Step_Number" : 36,
+    "Is_Manual_Step" : false,
+    "Skip_Test_Step" : false,
+    "Is_Sap" : false,
+    "Sap_Strategy" : null,
+    "Data_View_Type" : "text"
+  }, {
+    "recordedAttributes" : [ ],
+    "Step_Number" : 37,
+    "Step_Description" : "verifyotp",
+    "Control_Type" : "WebElement",
+    "Locator_Type" : "Name",
+    "Locator_Value" : "46cccstsvc",
+    "User_Action" : "Verify Otp",
+    "Data_Column" : "otp5",
+    "Step_Property" : "text",
+    "Step_Index" : "",
+    "Step_Data" : "",
+    "Screenshot_Enabled" : true,
+    "Optional_Step_Enabled" : false,
+    "Parameterized_Step_Enabled" : false,
+    "Shadow_Step_Enabled" : false,
+    "Is_Iterate_Step" : false,
+    "Parent_Step_Number" : 37,
+    "Is_Manual_Step" : true,
+    "Skip_Test_Step" : false,
+    "Is_Sap" : false,
+    "Sap_Strategy" : null,
+    "Data_View_Type" : "text"
+  } ],
+  "functionSteps" : [ ],
+  "iterateData" : [ ],
+  "recordedAttributes" : [ ],
+  "isManualStep" : false
+}

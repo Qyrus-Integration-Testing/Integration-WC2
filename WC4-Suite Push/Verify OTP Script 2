@@ -1,0 +1,271 @@
+{
+  "testSteps" : [ {
+    "recordedAttributes" : [ ],
+    "Step_Number" : 1,
+    "Step_Description" : "go to URL",
+    "Control_Type" : "WebElement",
+    "Locator_Type" : "",
+    "Locator_Value" : "",
+    "User_Action" : "Go to url",
+    "Data_Column" : "1",
+    "Step_Property" : "text",
+    "Step_Index" : "",
+    "Step_Data" : "https://only-testing-blog.blogspot.com/2013/09/test.html?\\",
+    "Screenshot_Enabled" : true,
+    "Optional_Step_Enabled" : false,
+    "Parameterized_Step_Enabled" : false,
+    "Shadow_Step_Enabled" : false,
+    "Is_Iterate_Step" : false,
+    "Parent_Step_Number" : 1,
+    "Is_Manual_Step" : true,
+    "Skip_Test_Step" : false,
+    "Is_Sap" : false,
+    "Sap_Strategy" : null,
+    "Data_View_Type" : "text"
+  }, {
+    "recordedAttributes" : [ {
+      "Id" : "fname"
+    }, {
+      "Name" : "fname"
+    }, {
+      "Xpath" : "//*[@id=\"fname\"]"
+    }, {
+      "Xpath" : "/html/body/div[3]/div[2]/div[2]/div[2]/div[2]/div[2]/div[2]/div/div[4]/div/div/div/div/div/div/div/div/div/div[2]/div/form/input"
+    }, {
+      "Xpath" : "(//input[@type='text'])[1]"
+    }, {
+      "Css" : "#fname"
+    } ],
+    "Step_Number" : 2,
+    "Step_Description" : "Click First name \nLast name \n I have a bike\n I have a car\n I have a boat\n Male\n Female\nSelect a file ",
+    "Control_Type" : "WebElement",
+    "Locator_Type" : "Id",
+    "Locator_Value" : "fname",
+    "User_Action" : "Click",
+    "Data_Column" : "2",
+    "Step_Property" : "text",
+    "Step_Index" : "",
+    "Step_Data" : "",
+    "Screenshot_Enabled" : true,
+    "Optional_Step_Enabled" : false,
+    "Parameterized_Step_Enabled" : false,
+    "Shadow_Step_Enabled" : false,
+    "Is_Iterate_Step" : false,
+    "Parent_Step_Number" : 2,
+    "Is_Manual_Step" : false,
+    "Skip_Test_Step" : false,
+    "Is_Sap" : false,
+    "Sap_Strategy" : null,
+    "Data_View_Type" : "text"
+  }, {
+    "recordedAttributes" : [ {
+      "Id" : "fname"
+    }, {
+      "Name" : "fname"
+    }, {
+      "Xpath" : "//*[@id=\"fname\"]"
+    }, {
+      "Xpath" : "/html/body/div[3]/div[2]/div[2]/div[2]/div[2]/div[2]/div[2]/div/div[4]/div/div/div/div/div/div/div/div/div/div[2]/div/form/input"
+    }, {
+      "Xpath" : "(//input[@type='text'])[1]"
+    }, {
+      "Css" : "#fname"
+    } ],
+    "Step_Number" : 3,
+    "Step_Description" : "Set First name \nLast name \n I have a bike\n I have a car\n I have a boat\n Male\n Female\nSelect a file ",
+    "Control_Type" : "WebElement",
+    "Locator_Type" : "Id",
+    "Locator_Value" : "fname",
+    "User_Action" : "Set",
+    "Data_Column" : "3",
+    "Step_Property" : "text",
+    "Step_Index" : "",
+    "Step_Data" : "Pavithra",
+    "Screenshot_Enabled" : true,
+    "Optional_Step_Enabled" : false,
+    "Parameterized_Step_Enabled" : false,
+    "Shadow_Step_Enabled" : false,
+    "Is_Iterate_Step" : false,
+    "Parent_Step_Number" : 3,
+    "Is_Manual_Step" : false,
+    "Skip_Test_Step" : false,
+    "Is_Sap" : false,
+    "Sap_Strategy" : null,
+    "Data_View_Type" : "text"
+  }, {
+    "recordedAttributes" : [ {
+      "Name" : "vehicle"
+    }, {
+      "Xpath" : "//*[@name=\"vehicle\"]"
+    }, {
+      "Xpath" : "/html/body/div[3]/div[2]/div[2]/div[2]/div[2]/div[2]/div[2]/div/div[4]/div/div/div/div/div/div/div/div/div/div[2]/div/form/input[4]"
+    }, {
+      "Xpath" : "(//input[@value='Car'])[1]"
+    }, {
+      "Css" : "#post-body-6522850981930750493>div>form>input:nth-of-type(4)",
+      "error" : "Locator unstable,input manually or select from list"
+    } ],
+    "Step_Number" : 4,
+    "Step_Description" : "Click First name \nLast name \n I have a bike\n I have a car\n I have a boat\n Male\n Female\nSelect a file ",
+    "Control_Type" : "WebElement",
+    "Locator_Type" : "Name",
+    "Locator_Value" : "vehicle",
+    "User_Action" : "Click",
+    "Data_Column" : "5",
+    "Step_Property" : "text",
+    "Step_Index" : "1",
+    "Step_Data" : "Car",
+    "Screenshot_Enabled" : true,
+    "Optional_Step_Enabled" : false,
+    "Parameterized_Step_Enabled" : false,
+    "Shadow_Step_Enabled" : false,
+    "Is_Iterate_Step" : false,
+    "Parent_Step_Number" : 4,
+    "Is_Manual_Step" : false,
+    "Skip_Test_Step" : false,
+    "Is_Sap" : false,
+    "Sap_Strategy" : null,
+    "Data_View_Type" : "text"
+  }, {
+    "recordedAttributes" : [ {
+      "Name" : "FromLB"
+    }, {
+      "Xpath" : "//*[@name=\"FromLB\"]"
+    }, {
+      "Xpath" : "/html/body/div[3]/div[2]/div[2]/div[2]/div[2]/div[2]/div[2]/div/div[4]/div/div/div/div/div/div/div/div/div/div[2]/div/form[2]/table/tbody/tr/td/select"
+    }, {
+      "Xpath" : "(//select[@name='FromLB'])[1]"
+    }, {
+      "Css" : "#post-body-6522850981930750493>div>form:nth-of-type(2)>table>tbody>tr>td>select",
+      "error" : "Locator unstable,input manually or select from list"
+    } ],
+    "Step_Number" : 5,
+    "Step_Description" : "Select Drop Down India",
+    "Control_Type" : "WebElement",
+    "Locator_Type" : "Name",
+    "Locator_Value" : "FromLB",
+    "User_Action" : "Select Drop Down",
+    "Data_Column" : "8",
+    "Step_Property" : "text",
+    "Step_Index" : "",
+    "Step_Data" : "India",
+    "Screenshot_Enabled" : true,
+    "Optional_Step_Enabled" : false,
+    "Parameterized_Step_Enabled" : false,
+    "Shadow_Step_Enabled" : false,
+    "Is_Iterate_Step" : false,
+    "Parent_Step_Number" : 5,
+    "Is_Manual_Step" : false,
+    "Skip_Test_Step" : false,
+    "Is_Sap" : false,
+    "Sap_Strategy" : null,
+    "Data_View_Type" : "text"
+  }, {
+    "recordedAttributes" : [ {
+      "Id" : "submitButton"
+    }, {
+      "Xpath" : "//*[@id=\"submitButton\"]"
+    }, {
+      "Xpath" : "/html/body/div[3]/div[2]/div[2]/div[2]/div[2]/div[2]/div[2]/div/div[4]/div/div/div/div/div/div/div/div/div/div[2]/div/form[3]/input"
+    }, {
+      "Xpath" : "(//input[@type='submit'])[1]"
+    }, {
+      "Css" : "#submitButton"
+    } ],
+    "Step_Number" : 6,
+    "Step_Description" : "Click Ready",
+    "Control_Type" : "WebElement",
+    "Locator_Type" : "Id",
+    "Locator_Value" : "submitButton",
+    "User_Action" : "Click",
+    "Data_Column" : "9",
+    "Step_Property" : "text",
+    "Step_Index" : "",
+    "Step_Data" : "",
+    "Screenshot_Enabled" : true,
+    "Optional_Step_Enabled" : false,
+    "Parameterized_Step_Enabled" : false,
+    "Shadow_Step_Enabled" : false,
+    "Is_Iterate_Step" : false,
+    "Parent_Step_Number" : 6,
+    "Is_Manual_Step" : false,
+    "Skip_Test_Step" : false,
+    "Is_Sap" : false,
+    "Sap_Strategy" : null,
+    "Data_View_Type" : "text"
+  }, {
+    "recordedAttributes" : [ {
+      "Id" : "fname"
+    }, {
+      "Name" : "fname"
+    }, {
+      "Xpath" : "//*[@id=\"fname\"]"
+    }, {
+      "Xpath" : "/html/body/div[3]/div[2]/div[2]/div[2]/div[2]/div[2]/div[2]/div/div[4]/div/div/div/div/div/div/div/div/div/div[2]/div/form/input"
+    }, {
+      "Xpath" : "(//input[@type='text'])[1]"
+    }, {
+      "Css" : "#fname"
+    } ],
+    "Step_Number" : 7,
+    "Step_Description" : "Click First name \nLast name \n I have a bike\n I have a car\n I have a boat\n Male\n Female\nSelect a file ",
+    "Control_Type" : "WebElement",
+    "Locator_Type" : "Id",
+    "Locator_Value" : "fname",
+    "User_Action" : "Click",
+    "Data_Column" : "10",
+    "Step_Property" : "text",
+    "Step_Index" : "",
+    "Step_Data" : "",
+    "Screenshot_Enabled" : true,
+    "Optional_Step_Enabled" : false,
+    "Parameterized_Step_Enabled" : false,
+    "Shadow_Step_Enabled" : false,
+    "Is_Iterate_Step" : false,
+    "Parent_Step_Number" : 7,
+    "Is_Manual_Step" : false,
+    "Skip_Test_Step" : false,
+    "Is_Sap" : false,
+    "Sap_Strategy" : null,
+    "Data_View_Type" : "text"
+  }, {
+    "recordedAttributes" : [ {
+      "Id" : "fname"
+    }, {
+      "Name" : "fname"
+    }, {
+      "Xpath" : "//*[@id=\"fname\"]"
+    }, {
+      "Xpath" : "/html/body/div[3]/div[2]/div[2]/div[2]/div[2]/div[2]/div[2]/div/div[4]/div/div/div/div/div/div/div/div/div/div[2]/div/form/input"
+    }, {
+      "Xpath" : "(//input[@type='text'])[1]"
+    }, {
+      "Css" : "#fname"
+    } ],
+    "Step_Number" : 8,
+    "Step_Description" : "Set First name \nLast name \n I have a bike\n I have a car\n I have a boat\n Male\n Female\nSelect a file ",
+    "Control_Type" : "WebElement",
+    "Locator_Type" : "Id",
+    "Locator_Value" : "fname",
+    "User_Action" : "Verify Otp",
+    "Data_Column" : "otp2",
+    "Step_Property" : "text",
+    "Step_Index" : "",
+    "Step_Data" : "",
+    "Screenshot_Enabled" : true,
+    "Optional_Step_Enabled" : false,
+    "Parameterized_Step_Enabled" : false,
+    "Shadow_Step_Enabled" : false,
+    "Is_Iterate_Step" : false,
+    "Parent_Step_Number" : 8,
+    "Is_Manual_Step" : true,
+    "Skip_Test_Step" : false,
+    "Is_Sap" : false,
+    "Sap_Strategy" : null,
+    "Data_View_Type" : "text"
+  } ],
+  "functionSteps" : [ ],
+  "iterateData" : [ ],
+  "recordedAttributes" : [ ],
+  "isManualStep" : false
+}
